@@ -1,1 +1,3 @@
-# Enterprise-Architecture-Labsheet1
+My Name : Malaka Senevirathna
+Course : HNDIT
+THis is my Github lab work.
